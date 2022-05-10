@@ -19,4 +19,6 @@ GitHubでも切れますが、Pycharmから切る方法を書いています。
 ![スクリーンショット 2022-05-10 21 45 42](https://user-images.githubusercontent.com/26107646/167636613-9c60b5fa-6a12-4405-b63f-71f74059bb8d.png)
 ![スクリーンショット 2022-05-10 21 47 07](https://user-images.githubusercontent.com/26107646/167636644-bdea82bd-16bb-465e-9464-bfccc6474778.png)
 
-GitHubで自分のブランチにアクセスすると、上のような状態になっているので、
+GitHubで自分のブランチにアクセスすると、上のような状態になっているので、Pull Requestを作成します。
+![スクリーンショット 2022-05-10 21 46 15](https://user-images.githubusercontent.com/26107646/167637494-34ff9c9c-e37c-48fd-8a17-cebb7d505e2f.png)
+タイトル（基本的にはissueと同じ名前で、taskを無くした状態で大丈夫です）を記入して、作成内容、変更内容、修正内容等を簡単にコメントします。最後に、issueをクローズするので、「Close #N」（Nはissueの番号、**くれぐれも間違えないように**）と書く。
