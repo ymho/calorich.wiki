@@ -27,6 +27,6 @@ GitHubでも切れますが、Pycharmから切る方法を書いています。
 ![image](https://user-images.githubusercontent.com/26107646/167638733-68da70b1-ff4b-42b1-84ab-b83e5cec2d6c.png)
 
 4. レビューがなされ、mergeが許可されたら、下記のようになります。
-![image](https://user-images.githubusercontent.com/26107646/167638938-755064ed-369d-43a1-ae7c-ecd13639c917.png)
+![スクリーンショット 2022-05-10 20 49 04](https://user-images.githubusercontent.com/26107646/167639183-9b713b47-00cb-4e96-8a35-2bbb09fe8285.png)
 必要のなくなったブランチは、「Delete Branch」します。
 
