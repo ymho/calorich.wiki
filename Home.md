@@ -3,7 +3,7 @@
 
 ***
 
-下記の２つはいずれも上記の２つから参照されています（ので通しで読むときは上２つだけでOK）
+下記の２つはいずれも上記の２つから参照されています（ので通しで読むときは上２つを読んだら下２つを読める）
 * [Git関連](https://github.com/ymho/calorich/wiki/Git%E9%96%A2%E9%80%A3):Git関連のガイド
 * [Pycharm関連](https://github.com/ymho/calorich/wiki/Pycharm%E9%96%A2%E9%80%A3)：Pycharm関連のガイド
 
