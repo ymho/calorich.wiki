@@ -22,19 +22,21 @@
 問題がなければ、コミットメッセージを書いて、コミットします。コミットメッセージには、後から読んでどんな変更や修正がしたか分かるようなことを簡潔に書いておきます。
 
 ## コミットメッセージに絵文字を入れよう！
-初めてのコミット（Initial Commit） 	🎉
-バージョンタグ（Version Tag） 	🔖
-新機能（New Feature） 	✨
-バグ修正（Bugfix） 	🐛
-リファクタリング(Refactoring) 	♻️
-ドキュメント（Documentation） 	📚
-デザインUI/UX(Accessibility) 	🎨
-パフォーマンス（Performance） 	🐎
-ツール（Tooling） 	🔧
-テスト（Tests） 	🚨
-非推奨追加（Deprecation） 	💩
-削除（Removal） 	🗑️
-WIP(Work In Progress) 	🚧
+| type                               | emoji |
+|------------------------------------|-------|
+| 初めてのコミット（Initial Commit） | 🎉     |
+| バージョンタグ（Version Tag）      | 🔖     |
+| 新機能（New Feature）              | ✨     |
+| バグ修正（Bugfix）                 | 🐛     |
+| リファクタリング(Refactoring)      | ♻️     |
+| ドキュメント（Documentation）      | 📚     |
+| デザインUI/UX(Accessibility)       | 🎨     |
+| パフォーマンス（Performance）      | 🐎     |
+| ツール（Tooling）                  | 🔧     |
+| テスト（Tests）                    | 🚨     |
+| 非推奨追加（Deprecation）          | 💩     |
+| 削除（Removal）                    | 🗑️     |
+| WIP(Work In Progress)              | 🚧     |
 
 こんな感じで絵文字を入れると、楽しいのと、見やすいので、積極的に入れていきましょう！
 （上記はREADME.mdにも貼っておきます）
