@@ -24,3 +24,6 @@ _注意！！！！画像では、`base:main < compare:task/●●●●●●�
 ![スクリーンショット 2022-05-10 20 49 04](https://user-images.githubusercontent.com/26107646/167639183-9b713b47-00cb-4e96-8a35-2bbb09fe8285.png)
 必要のなくなったブランチは、「Delete Branch」します。
 
+
+# ブランチの切り方
+GitHubでも切れますが、Pycharmから切る方法を書いています。
