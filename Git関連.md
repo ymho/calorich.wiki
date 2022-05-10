@@ -27,7 +27,7 @@ GitHubでも切れますが、Pycharmから切る方法を書いています。
 ![スクリーンショット 2022-05-10 21 46 15](https://user-images.githubusercontent.com/26107646/167637494-34ff9c9c-e37c-48fd-8a17-cebb7d505e2f.png)
 タイトル（基本的にはissueと同じ名前で、taskを無くした状態で大丈夫です）を記入して、作成内容、変更内容、修正内容等を簡単にコメントします。最後に、issueをクローズするので、「Close #N」（Nはissueの番号、**くれぐれも間違えないように**）と書く。
 
-_注意！！！！画像では、main < task/●●●●●●●になってますが、これは誤りです。全ての場合において、dev < task/●●●●●●●です。_
+_注意！！！！画像では、base:main < task/●●●●●●●になってますが、これは誤りです。全ての場合において、compare:dev < task/●●●●●●●です。_
 
 3. 終わったら、Merge Pull Requestします。
 ![image](https://user-images.githubusercontent.com/26107646/167638733-68da70b1-ff4b-42b1-84ab-b83e5cec2d6c.png)
