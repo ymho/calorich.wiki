@@ -26,4 +26,4 @@ _注意！！！！画像では、`base:main < compare:task/●●●●●●�
 
 
 # ブランチの切り方
-GitHubでも切れますが、Pycharmから切る方法を書いています。
+GitHubでも切れますが、[Pycharmから切る方法](https://github.com/ymho/calorich/wiki/Pycharm%E9%96%A2%E9%80%A3#%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E3%81%AE%E5%88%87%E3%82%8A%E6%96%B9)を書いています。
