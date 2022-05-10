@@ -29,3 +29,15 @@
 ![スクリーンショット 2022-05-10 21 44 52](https://user-images.githubusercontent.com/26107646/167640893-f1ce62ad-b9fb-43e9-b2fa-5f6cdde47737.png)
 
 ここの上むきの矢印を押します。正常に終了しない場合はslackなどで教えてください。
+
+***
+
+# ブランチの切り方
+GitHubでも切れますが、Pycharmから切る方法を書いています。
+
+![image](https://user-images.githubusercontent.com/26107646/167626528-a43c4df8-0db6-45a1-9caa-979188f119cc.png)
+
+1. 下のブランチ名をクリックして、「＋新規ブランチ」をクリックします。
+2. ブランチ名（ブランチを切る前に作っているはずのissueと同じ名前）を設定します
+![image](https://user-images.githubusercontent.com/26107646/167627044-7f3456a8-563a-4e41-bb1a-1299b49f72b6.png)
+3. 「作成」を押します。チェックアウトするにチェックを入れていると、作ったブランチに自動で切り替わります。
