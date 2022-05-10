@@ -33,7 +33,6 @@
 ***
 
 # ブランチの切り方
-GitHubでも切れますが、Pycharmから切る方法を書いています。
 
 ![image](https://user-images.githubusercontent.com/26107646/167626528-a43c4df8-0db6-45a1-9caa-979188f119cc.png)
 
