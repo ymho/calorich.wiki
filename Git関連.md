@@ -1,0 +1,22 @@
+# issueの作り方
+[ymho/calorich/issues](https://github.com/ymho/calorich/issues)にアクセスして、NEW ISSUEを押す。
+![image](https://user-images.githubusercontent.com/26107646/167626396-a33edfac-084b-423a-ad91-9e1844c844b1.png)
+
+Titleに「task:自分のやる作業」を書き、必要に応じてその下のテキストボックスに作業内容の説明を加える。
+
+# ブランチの切り方
+GitHubでも切れますが、Pycharmから切る方法を書いています。
+
+![image](https://user-images.githubusercontent.com/26107646/167626528-a43c4df8-0db6-45a1-9caa-979188f119cc.png)
+
+1. 下のブランチ名をクリックして、「＋新規ブランチ」をクリックします。
+2. ブランチ名（ブランチを切る前に作っているはずのissueと同じ名前）を設定します
+![image](https://user-images.githubusercontent.com/26107646/167627044-7f3456a8-563a-4e41-bb1a-1299b49f72b6.png)
+3. 「作成」を押します。チェックアウトするにチェックを入れていると、作ったブランチに自動で切り替わります。
+
+# プルリクエストの投げ方
+1. 「task/●●●●●●●」ブランチで作業（１回以上のコミット＆プッシュ）が**終わったら**、このブランチをdevブランチにマージ（元の枝に結合）します。
+![スクリーンショット 2022-05-10 21 45 42](https://user-images.githubusercontent.com/26107646/167636613-9c60b5fa-6a12-4405-b63f-71f74059bb8d.png)
+![スクリーンショット 2022-05-10 21 47 07](https://user-images.githubusercontent.com/26107646/167636644-bdea82bd-16bb-465e-9464-bfccc6474778.png)
+
+GitHubで自分のブランチにアクセスすると、上のような状態になっているので、
